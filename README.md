@@ -1,2 +1,9 @@
-# fast-currency-converter-util
-A simple currency converter project
+# Currency Converter
+
+A simple currency converter project.
+\n
+## Getting Started
+
+```bash
+python app.py
+```
